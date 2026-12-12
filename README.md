@@ -1,6 +1,6 @@
 # Rentala Sruthi 
 
-### AI & ML Undergraduate | AI Engineering | Software Development
+### AI & ML Undergraduate | Software Development
 
 B.Tech Computer Science and Engineering (AI & ML) student at **BVRIT Hyderabad College of Engineering for Women**.
 
